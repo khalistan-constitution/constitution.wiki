@@ -1,4 +1,4 @@
-# ****The Khalistan Constitution Project Wiki
+# The Khalistan Constitution Project Wiki
 
 ***
 
