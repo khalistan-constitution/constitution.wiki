@@ -63,3 +63,13 @@ The following link shows you how to do a pull request:
 
 
 ***
+
+## Github Help
+
+Github has excellent help: [Github Guides](https://guides.github.com/)
+
+
+
+***
+
+
