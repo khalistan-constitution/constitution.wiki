@@ -22,3 +22,14 @@ It does not cost anything to participate and contribute to this project. You onl
   [How To Create And Use Github Issues](https://guides.github.com/features/issues/)
 
 
+***
+
+## Github Pull Requests
+
+The following link shows you how to do a pull request:
+
+[How to do a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests)
+
+
+
+***
