@@ -28,3 +28,10 @@ Maija Setälä is an Academy Research Fellow at the University of Turku,Finland.
 Providing a variety of theoretical and methodological approaches used in the study of referendums, this book is divided into three parts: ‘Referendums and the models of democracy’, ‘The demand for referendums: party ideologies and strategies’, and ‘Referendum campaigns and voter behaviour’. It features case studies on Ireland, Israel, Canada, California, Italy, Liechtenstein, Switzerland, the Nordic countries, the Netherlands, Spain and the EU Constitutional Treaty.
 
 ***
+
+Tierney, Stephen, Constitutional Referendums: The Theory and Practice of Republican Deliberation, Oxford University Press, 2012
+
+This book looks at the new wave of ‘direct constitutional democracy’. It identifies and studies four types of constitutional process where the referendum is regularly used today: the founding of new states, most recently Montenegro in 2006 and South Sudan in 2011; the amendment of constitutions or the creation of new ones, for example in Iraq in 2005; the establishment of complex new models of sub-state autonomy, particularly in multinational states such as Spain and the UK; and the transfer of sovereign powers from the state to international institutions.
+
+***
+
