@@ -21,4 +21,10 @@ The author is a Reader in Politics at Open University, UK.
 
 ***
 
+Setälä, Maijaa and Schiller, Theo (eds), **Referendums and Representative Democracy**, Routledge, 2009
 
+Maija Setälä is an Academy Research Fellow at the University of Turku,Finland. Theo Schiller is Emeritus Professor of Political Science at Philipps University Marburg, Germany, and Head of the Centre of Citizen Participation and Direct Democracy. 
+
+Providing a variety of theoretical and methodological approaches used in the study of referendums, this book is divided into three parts: ‘Referendums and the models of democracy’, ‘The demand for referendums: party ideologies and strategies’, and ‘Referendum campaigns and voter behaviour’. It features case studies on Ireland, Israel, Canada, California, Italy, Liechtenstein, Switzerland, the Nordic countries, the Netherlands, Spain and the EU Constitutional Treaty.
+
+***
