@@ -1,4 +1,12 @@
 
+# The Referendum Process And International Law
+***
+
+Closa, Carlos, Margiotta, Constanza and Martinico, Guieseppe (eds.), **Between Democracy and Law The Amorality of Secession**, Routledge 2020 
+
+Understanding the new wave of secessionism and the rebirth of secessionism in fully democratic contexts in plurinational states like Canada, UK and Spain.
+
+***
 
 İlker, Gökhan Şen, **Sovereignty Referendums in International and Constitutional Law**, Springer International Publishing Switzerland 2015
 
@@ -29,7 +37,7 @@ Providing a variety of theoretical and methodological approaches used in the stu
 
 ***
 
-Tierney, Stephen, Constitutional Referendums: The Theory and Practice of Republican Deliberation, Oxford University Press, 2012
+Tierney, Stephen, **Constitutional Referendums: The Theory and Practice of Republican Deliberation**, Oxford University Press, 2012
 
 This book looks at the new wave of ‘direct constitutional democracy’. It identifies and studies four types of constitutional process where the referendum is regularly used today: the founding of new states, most recently Montenegro in 2006 and South Sudan in 2011; the amendment of constitutions or the creation of new ones, for example in Iraq in 2005; the establishment of complex new models of sub-state autonomy, particularly in multinational states such as Spain and the UK; and the transfer of sovereign powers from the state to international institutions.
 
