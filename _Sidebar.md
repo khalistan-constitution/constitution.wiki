@@ -5,3 +5,5 @@
 [How To Use Github For This Project](https://github.com/khalistan-constitution/constitution/wiki)
 
 [A Short History Of Khalistan](https://github.com/khalistan-constitution/constitution/wiki/A-Short-History-Of-Khalistan)
+
+[Cultural Foundations Of Khalistan ](https://github.com/khalistan-constitution/constitution/wiki/Cultural-Foundations-Of-Khalistan)
