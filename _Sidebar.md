@@ -8,4 +8,6 @@
 
 [Cultural Foundations Of Khalistan ](https://github.com/khalistan-constitution/constitution/wiki/Cultural-Foundations-Of-Khalistan)
 
-[Literature On Consitutions And Referendums ](https://github.com/khalistan-constitution/constitution/wiki/Academic-Resources-On-Sovereignty-Referendums)
+[Literature On Referendums ](https://github.com/khalistan-constitution/constitution/wiki/Academic-Resources-On-Sovereignty-Referendums)
+
+[Constitutional Law](https://github.com/khalistan-constitution/constitution/wiki/Constitutional-Law)
