@@ -9,8 +9,8 @@ Stephens Otis and Cheb John, **Constitutional Law Volume II: Civil Rights And Li
 
    
 # US Bill Of Rights
-
-Amar Akhil, **Bill Of Rights Creation And Reconstruction**, Yale University Press, 1998
+ 
+Amar Akhil, **Bill Of Rights Creation And Reconstruction**, Yale University Press, 1998 
 Amar Akhil and Adams Les, **The Bill Of Rights Primer A Citizen's Guidebook To The American Bill Of Rights**, Skyhorse Publishing, undated
 
 
